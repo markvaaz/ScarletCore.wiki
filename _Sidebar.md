@@ -3,58 +3,58 @@
 <details>
 <summary><strong>Data</strong></summary>
 
-- [Database](Data.Database)
-- [PlayerData](Data.PlayerData)
-- [Settings](Data.Settings)
+- [Database](Database)
+- [PlayerData](PlayerData)
+- [Settings](Settings)
 
 </details>
 
 <details>
 <summary><strong>Events</strong></summary>
 
-- [CustomEventManager](Events.CustomEventManager)
-- [EventManager](Events.EventManager)
-- [OnAnyDeath](Events.OnAnyDeath)
-- [OnChatMessage](Events.OnChatMessage)
-- [OnDealDamage](Events.OnDealDamage)
-- [OnOtherDeath](Events.OnOtherDeath)
-- [OnPlayerDeath](Events.OnPlayerDeath)
-- [OnServantDeath](Events.OnServantDeath)
-- [OnVBloodDeath](Events.OnVBloodDeath)
+- [CustomEventManager](CustomEventManager)
+- [EventManager](EventManager)
+- [OnAnyDeath](OnAnyDeath)
+- [OnChatMessage](OnChatMessage)
+- [OnDealDamage](OnDealDamage)
+- [OnOtherDeath](OnOtherDeath)
+- [OnPlayerDeath](OnPlayerDeath)
+- [OnServantDeath](OnServantDeath)
+- [OnVBloodDeath](OnVBloodDeath)
 
 </details>
 
 <details>
 <summary><strong>Services</strong></summary>
 
-- [AbilityService](Services.AbilityService)
-- [AdminService](Services.AdminService)
-- [BuffService](Services.BuffService)
-- [ClanService](Services.ClanService)
-- [InventoryService](Services.InventoryService)
-- [KickBanService](Services.KickBanService)
-- [MessageService](Services.MessageService)
-- [PlayerService](Services.PlayerService)
-- [RevealMapService](Services.RevealMapService)
-- [TeleportService](Services.TeleportService)
-- [UnitSpawnerService](Services.UnitSpawnerService)
+- [AbilityService](AbilityService)
+- [AdminService](AdminService)
+- [BuffService](BuffService)
+- [ClanService](ClanService)
+- [InventoryService](InventoryService)
+- [KickBanService](KickBanService)
+- [MessageService](MessageService)
+- [PlayerService](PlayerService)
+- [RevealMapService](RevealMapService)
+- [TeleportService](TeleportService)
+- [UnitSpawnerService](UnitSpawnerService)
 
 </details>
 
 <details>
 <summary><strong>Systems</strong></summary>
 
-- [ActionScheduler](Systems.ActionScheduler)
-- [CoroutineHandler](Systems.CoroutineHandler)
-- [GameSystems](Systems.GameSystems)
+- [ActionScheduler](ActionScheduler)
+- [CoroutineHandler](CoroutineHandler)
+- [GameSystems](GameSystems)
 
 </details>
 
 <details>
 <summary><strong>Utils</strong></summary>
 
-- [Logger](Utils.Logger)
-- [RichTextFormatter](Utils.RichTextFormatter)
-- [MathUtility](Utils.MathUtility)
+- [Logger](Logger)
+- [RichTextFormatter](RichTextFormatter)
+- [MathUtility](MathUtility)
 
 </details>
