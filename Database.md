@@ -1,5 +1,3 @@
-# Database
-
 The Database class provides JSON-based data persistence for V Rising mods. Each database instance creates its own folder and manages file operations with caching.
 
 ## Overview
