@@ -1,5 +1,3 @@
-# PlayerData
-
 PlayerData represents comprehensive player information and is managed internally by the PlayerService. This class should not be instantiated directly - access player data through PlayerService methods.
 
 ## Overview
