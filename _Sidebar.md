@@ -1,4 +1,4 @@
-▶ [Home](Home)
+&#9654; [Home](Home)
 
 <details>
 <summary><strong>Data</strong></summary>
