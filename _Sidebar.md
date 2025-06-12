@@ -3,9 +3,9 @@
 <details>
 <summary><strong>Data</strong></summary>
 
-> [Database](Database)<br>
-> [PlayerData](PlayerData)<br>
-> [Settings](Settings)<br>
+> - [Database](Database)<br>
+> - [PlayerData](PlayerData)<br>
+> - [Settings](Settings)<br>
 
 </details>
 
