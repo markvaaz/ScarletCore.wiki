@@ -54,7 +54,7 @@
 <summary><strong>Utils</strong></summary>
 
 - [Logger](Logger)
-- [RichTextFormatter](RichTextFormatter)
 - [MathUtility](MathUtility)
+- [RichTextFormatter](RichTextFormatter)
 
 </details>
