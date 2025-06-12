@@ -1,60 +1,60 @@
-> [Home](Home)
+- [Home](Home)
 
 <details>
 <summary><strong>Data</strong></summary>
 
-> - [Database](Database)<br>
-> - [PlayerData](PlayerData)<br>
-> - [Settings](Settings)<br>
+- [Database](Data.Database)
+- [PlayerData](Data.PlayerData)
+- [Settings](Data.Settings)
 
 </details>
 
 <details>
 <summary><strong>Events</strong></summary>
 
-> [CustomEventManager](CustomEventManager)<br>
-> [EventManager](EventManager)<br>
-> [OnAnyDeath](OnAnyDeath)<br>
-> [OnChatMessage](OnChatMessage)<br>
-> [OnDealDamage](OnDealDamage)<br>
-> [OnOtherDeath](OnOtherDeath)<br>
-> [OnPlayerDeath](OnPlayerDeath)<br>
-> [OnServantDeath](OnServantDeath)<br>
-> [OnVBloodDeath](OnVBloodDeath)<br>
+- [CustomEventManager](Events.CustomEventManager)
+- [EventManager](Events.EventManager)
+- [OnAnyDeath](Events.OnAnyDeath)
+- [OnChatMessage](Events.OnChatMessage)
+- [OnDealDamage](Events.OnDealDamage)
+- [OnOtherDeath](Events.OnOtherDeath)
+- [OnPlayerDeath](Events.OnPlayerDeath)
+- [OnServantDeath](Events.OnServantDeath)
+- [OnVBloodDeath](Events.OnVBloodDeath)
 
 </details>
 
 <details>
 <summary><strong>Services</strong></summary>
 
-> [AbilityService](AbilityService)<br>
-> [AdminService](AdminService)<br>
-> [BuffService](BuffService)<br>
-> [ClanService](ClanService)<br>
-> [InventoryService](InventoryService)<br>
-> [KickBanService](KickBanService)<br>
-> [MessageService](MessageService)<br>
-> [PlayerService](PlayerService)<br>
-> [RevealMapService](RevealMapService)<br>
-> [TeleportService](TeleportService)<br>
-> [UnitSpawnerService](UnitSpawnerService)<br>
+- [AbilityService](Services.AbilityService)
+- [AdminService](Services.AdminService)
+- [BuffService](Services.BuffService)
+- [ClanService](Services.ClanService)
+- [InventoryService](Services.InventoryService)
+- [KickBanService](Services.KickBanService)
+- [MessageService](Services.MessageService)
+- [PlayerService](Services.PlayerService)
+- [RevealMapService](Services.RevealMapService)
+- [TeleportService](Services.TeleportService)
+- [UnitSpawnerService](Services.UnitSpawnerService)
 
 </details>
 
 <details>
 <summary><strong>Systems</strong></summary>
 
-> [ActionScheduler](ActionScheduler)<br>
-> [CoroutineHandler](CoroutineHandler)<br>
-> [GameSystems](GameSystems)<br>
+- [ActionScheduler](Systems.ActionScheduler)
+- [CoroutineHandler](Systems.CoroutineHandler)
+- [GameSystems](Systems.GameSystems)
 
 </details>
 
 <details>
 <summary><strong>Utils</strong></summary>
 
-> [Logger](Logger)<br>
-> [RichTextFormatter](RichTextFormatter)<br>
-> [MathUtility](MathUtility)<br>
+- [Logger](Utils.Logger)
+- [RichTextFormatter](Utils.RichTextFormatter)
+- [MathUtility](Utils.MathUtility)
 
 </details>
